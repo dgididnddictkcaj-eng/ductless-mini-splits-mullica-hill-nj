@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ductless Mini Split Installation & Repair | Mullica Hill, NJ | Expert HVAC Services</title>
+    <meta name="description" content="Professional ductless mini split installation, repair & maintenance in Mullica Hill, NJ. 24/7 emergency service, free estimates. Call (888) 918-9104 for expert HVAC solutions.">
+    <meta name="keywords" content="ductless mini splits, HVAC, air conditioning, heating, Mullica Hill NJ, 08062, emergency service, installation, repair">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZJGBZXWSD"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PZJGBZXWSD');
+    </script>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Mullica Hill Ductless Mini Split Experts",
+        "image": "https://example.com/logo.jpg",
+        "telephone": "(888) 918-9104",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "123 Main Street",
+            "addressLocality": "Mullica Hill",
+            "addressRegion": "NJ",
+            "postalCode": "08062",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 39.7391,
+            "longitude": -75.2238
+        },
+        "url": "https://mullichahillductless.com",
+        "sameAs": [
+            "https://www.facebook.com/mullichahillductless",
+            "https://www.google.com/maps/place/mullica+hill+nj"
+        ],
+        "openingHours": "Mo-Su 00:00-23:59",
+        "priceRange": "$$",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "247"
+        },
+        "review": [
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "Sarah Johnson"
+                },
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": "5"
+                },
+                "reviewBody": "Excellent service! They installed our ductless mini split system quickly and professionally. Highly recommend!"
+            }
+        ],
+        "serviceArea": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.7391,
+                "longitude": -75.2238
+            },
+            "geoRadius": "25000"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "HVAC Services",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Ductless Mini Split Installation"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "HVAC Repair"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Emergency HVAC Service"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Header & Navigation */
+        .header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(26, 0, 51, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #FFD700;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-menu a:hover {
+            color: #FFD700;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Floating CTA */
+        .floating-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #8B0000;
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3);
+            z-index: 1001;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        .floating-cta:hover {
+            background: #A52A2A;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(139, 0, 0, 0.4);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3); }
+            50% { box-shadow: 0 4px 20px rgba(139, 0, 0, 0.6); }
+            100% { box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3); }
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #1a0033 0%, #2d0066 50%, #1a0033 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,215,0,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #FFD700, #FFF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            margin: 0.5rem;
+        }
+
+        .cta-button:hover {
+            background: #A52A2A;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(139, 0, 0, 0.4);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            border: 2px solid #FFD700;
+            color: #FFD700;
+        }
+
+        .cta-secondary:hover {
+            background: #FFD700;
+            color: #1a0033;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 5rem 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1a0033;
+            margin-bottom: 3rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 3rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-top: 4px solid #FFD700;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .service-card h3 {
+            color: #1a0033;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* About Section */
+        .about {
+            background: #f8f9fa;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            color: #1a0033;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            color: #666;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .features-list {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .features-list li {
+            padding: 0.5rem 0;
+            color: #666;
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .features-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background: #1a0033;
+            color: white;
+        }
+
+        .reviews .section-title {
+            color: white;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .review-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .review-stars {
+            color: #FFD700;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .review-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .review-author {
+            font-weight: 600;
+            color: #FFD700;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: #f8f9fa;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info h3 {
+            color: #1a0033;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .contact-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-item strong {
+            color: #1a0033;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .emergency-banner {
+            background: #8B0000;
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .emergency-banner h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .emergency-phone {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #FFD700;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1a0033;
+            color: white;
+            padding: 3rem 0 1rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: #FFD700;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            line-height: 1.6;
+        }
+
+        .footer-section a:hover {
+            color: #FFD700;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #444;
+            padding-top: 1rem;
+            color: #999;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: #1a0033;
+                flex-direction: column;
+                padding: 1rem;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .floating-cta {
+                bottom: 10px;
+                right: 10px;
+                padding: 0.8rem 1.2rem;
+                font-size: 0.9rem;
+            }
+
+            .section {
+                padding: 3rem 0;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .services-grid,
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">Mullica Hill Ductless Experts</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-toggle">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Floating CTA -->
+    <a href="tel:8889189104" class="floating-cta">📞 (888) 918-9104</a>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Expert Ductless Mini Split Services in Mullica Hill, NJ</h1>
+            <p>Professional installation, repair, and maintenance of ductless mini split systems. Serving Mullica Hill (08062) and surrounding areas with 24/7 emergency service.</p>
+            <a href="tel:8889189104" class="cta-button">Call Now: (888) 918-9104</a>
+            <a href="#contact" class="cta-button cta-secondary">Free Estimate</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Comprehensive HVAC Services in Mullica Hill, NJ</h2>
+            <p class="section-subtitle">From ductless mini split installation to complete HVAC solutions, our expert technicians provide reliable, professional service throughout Mullica Hill and the 08062 area.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Ductless Mini Split Installation</h3>
+                    <p>Professional installation of energy-efficient ductless mini split systems. Our certified technicians ensure proper sizing, placement, and installation for optimal performance and energy savings in your Mullica Hill home or business.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Ductless Mini Split Repair</h3>
+                    <p>Expert repair services for all ductless mini split brands and models. We diagnose and fix issues quickly to restore comfort to your Mullica Hill property with minimal downtime and maximum efficiency.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>24/7 Emergency HVAC Service</h3>
+                    <p>Round-the-clock emergency service for urgent HVAC issues in Mullica Hill, NJ. Our emergency technicians are available 24/7 to restore your heating and cooling systems when you need it most.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Air Conditioning Installation</h3>
+                    <p>Complete central air conditioning system installation and replacement services. We help Mullica Hill residents choose the right AC system for their home size, budget, and energy efficiency goals.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Heating System Installation</h3>
+                    <p>Professional installation of furnaces, heat pumps, and boiler systems. Our heating experts ensure your Mullica Hill home stays warm and comfortable throughout New Jersey's cold winters.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>HVAC Maintenance & Tune-ups</h3>
+                    <p>Preventive maintenance services to keep your HVAC systems running efficiently. Regular tune-ups extend equipment life, improve energy efficiency, and prevent costly breakdowns in your Mullica Hill property.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Ductwork Installation & Repair</h3>
+                    <p>Professional ductwork services including installation, repair, and sealing. Properly installed and maintained ducts ensure optimal airflow and energy efficiency throughout your Mullica Hill home.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Indoor Air Quality Solutions</h3>
+                    <p>Comprehensive indoor air quality services including air purifiers, humidifiers, dehumidifiers, and ventilation systems to ensure healthy, clean air in your Mullica Hill home or business.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Thermostat Installation & Repair</h3>
+                    <p>Smart thermostat installation and traditional thermostat repair services. Upgrade your Mullica Hill home with programmable and WiFi-enabled thermostats for better comfort control and energy savings.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Refrigerant Leak Detection</h3>
+                    <p>Advanced leak detection services using electronic leak detectors and UV dyes. Our technicians quickly locate and repair refrigerant leaks to restore your system's efficiency and protect the environment.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>HVAC Noise Reduction</h3>
+                    <p>Specialized noise reduction services for noisy HVAC systems. We identify and eliminate sources of unwanted noise to ensure quiet, comfortable operation of your heating and cooling equipment.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Insulation Services</h3>
+                    <p>Professional insulation installation and upgrade services. Proper insulation improves energy efficiency, reduces utility costs, and enhances comfort in your Mullica Hill home year-round.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Expansion Tank Installation</h3>
+                    <p>Expert installation and replacement of expansion tanks for hydronic heating systems. Properly sized and installed expansion tanks prevent pressure issues and extend system life.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Heat Pump Services</h3>
+                    <p>Complete heat pump installation, repair, and maintenance services. Heat pumps provide efficient heating and cooling for Mullica Hill homes, offering year-round comfort and energy savings.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Boiler Installation & Repair</h3>
+                    <p>Professional boiler services including installation, repair, and maintenance. Our certified technicians work on all boiler types to ensure reliable heating for your Mullica Hill property.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Commercial HVAC Services</h3>
+                    <p>Comprehensive commercial HVAC solutions for businesses in Mullica Hill and surrounding areas. From small offices to large commercial buildings, we provide reliable heating and cooling services.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Energy Efficiency Audits</h3>
+                    <p>Professional energy audits to identify opportunities for improved efficiency and cost savings. Our comprehensive assessments help Mullica Hill property owners reduce energy consumption and utility costs.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Zoning System Installation</h3>
+                    <p>Advanced zoning system installation for customized comfort control. Zone your Mullica Hill home to heat and cool only the areas you're using, maximizing comfort and minimizing energy waste.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Trusted HVAC Experts Serving Mullica Hill, NJ</h2>
+                    <p>For over a decade, we've been the premier choice for ductless mini split installation and comprehensive HVAC services in Mullica Hill, New Jersey. Our team of certified, experienced technicians specializes in energy-efficient heating and cooling solutions that keep your home comfortable year-round while reducing energy costs.</p>
+                    
+                    <p>Located in the heart of Gloucester County, Mullica Hill (zip code 08062) experiences diverse weather conditions throughout the year. From hot, humid summers to cold, snowy winters, your HVAC system works hard to maintain comfort. That's why we focus on providing reliable, efficient solutions that can handle New Jersey's challenging climate.</p>
+                    
+                    <p>Our commitment to excellence extends beyond just installation and repair. We believe in building long-term relationships with our customers through honest communication, fair pricing, and exceptional service. Every technician on our team is fully licensed, insured, and continuously trained on the latest HVAC technologies and best practices.</p>
+                    
+                    <p>Whether you need a new ductless mini split system installed, emergency repair service, or routine maintenance, we approach every job with the same level of professionalism and attention to detail. Our goal is not just to fix your immediate problem, but to provide solutions that enhance your comfort, improve your indoor air quality, and reduce your energy consumption for years to come.</p>
+                    
+                    <ul class="features-list">
+                        <li>Licensed and insured HVAC professionals</li>
+                        <li>24/7 emergency service availability</li>
+                        <li>Free estimates on all installations</li>
+                        <li>Financing options available</li>
+                        <li>Manufacturer warranties on all equipment</li>
+                        <li>100% satisfaction guarantee</li>
+                        <li>Serving Mullica Hill and surrounding areas</li>
+                        <li>Energy-efficient solutions specialist</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div style="background: linear-gradient(135deg, #1a0033, #FFD700); height: 400px; border-radius: 15px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem; text-align: center; padding: 2rem;">
+                        Professional HVAC Technician<br>Installing Ductless Mini Split<br>in Mullica Hill Home
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section reviews">
+        <div class="container">
+            <h2 class="section-title">Real Reviews from Satisfied Customers</h2>
+            <p class="section-subtitle" style="color: #ccc;">Don't just take our word for it. Here's what our Mullica Hill customers have to say about our ductless mini split and HVAC services.</p>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Outstanding service! They installed our ductless mini split system in our Mullica Hill home last month. The technicians were professional, clean, and explained everything thoroughly. Our energy bills have already decreased significantly!"</p>
+                    <p class="review-author">- Sarah Johnson, Mullica Hill</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Called them for emergency service when our heat pump failed during the winter storm. They came out the same day and had us back up and running within hours. Truly reliable 24/7 service!"</p>
+                    <p class="review-author">- Mike Rodriguez, Mullica Hill</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Best HVAC company in the area! They've maintained our systems for three years now. Always on time, fair pricing, and excellent workmanship. Highly recommend to anyone in Mullica Hill."</p>
+                    <p class="review-author">- Jennifer Chen, Mullica Hill</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Professional installation of our new ductless system. The team was courteous, efficient, and left our home cleaner than when they arrived. The system works perfectly and is whisper quiet."</p>
+                    <p class="review-author">- Robert Thompson, Mullica Hill</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Excellent customer service from start to finish. They provided a detailed estimate, completed the work on schedule, and followed up to ensure everything was working perfectly. True professionals!"</p>
+                    <p class="review-author">- Lisa Martinez, Mullica Hill</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Fast, reliable service when our AC went out during the summer heat wave. They diagnosed the problem quickly and had replacement parts on the truck. Back to cool comfort in no time!"</p>
+                    <p class="review-author">- David Wilson, Mullica Hill</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us for Expert HVAC Service</h2>
+            <p class="section-subtitle">Ready to improve your home's comfort and energy efficiency? Contact our Mullica Hill HVAC experts today for a free estimate on ductless mini split installation or any of our comprehensive heating and cooling services.</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get Your Free Estimate Today</h3>
+                    
+                    <div class="contact-item">
+                        <strong>Phone:</strong>
+                        <a href="tel:8889189104" style="color: #8B0000; font-size: 1.2rem; font-weight: 600;">(888) 918-9104</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Service Areas:</strong>
+                        Mullica Hill, NJ 08062 and surrounding areas including Glassboro, Sewell, Pitman, Mantua, and Washington Township
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Business Hours:</strong>
+                        Monday - Friday: 7:00 AM - 7:00 PM<br>
+                        Saturday: 8:00 AM - 5:00 PM<br>
+                        Sunday: Emergency Service Only
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Emergency Service:</strong>
+                        Available 24/7 for urgent HVAC repairs and service calls throughout Mullica Hill and Gloucester County
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Financing:</strong>
+                        Flexible financing options available for qualified customers. Ask about our current promotions and seasonal specials.
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Warranties:</strong>
+                        All installations include manufacturer warranties plus our additional service guarantee for your peace of mind.
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Why Choose Our Ductless Mini Split Services?</h3>
+                    <p>When you choose our team for your ductless mini split installation or HVAC service needs in Mullica Hill, you're getting more than just technical expertise. You're partnering with a local company that understands the unique climate challenges of South Jersey and is committed to providing solutions that work for your specific situation.</p>
+                    
+                    <p>Our ductless mini split systems offer numerous advantages for Mullica Hill homeowners. These energy-efficient systems provide both heating and cooling, making them perfect for New Jersey's variable climate. Unlike traditional HVAC systems that lose energy through ductwork, ductless systems deliver conditioned air directly to each room, resulting in significant energy savings and improved comfort control.</p>
+                    
+                    <p>We work with all major ductless mini split brands including Mitsubishi, Daikin, Fujitsu, LG, and Samsung. Our technicians are factory-trained and certified to install, service, and repair these sophisticated systems. We'll help you choose the right system size and configuration for your home's layout, ensuring optimal performance and efficiency.</p>
+                    
+                    <p>Beyond ductless systems, our comprehensive HVAC services cover everything from traditional central air conditioning and heating systems to advanced indoor air quality solutions. We believe in providing honest assessments and recommendations that prioritize your comfort, budget, and long-term satisfaction.</p>
+                </div>
+            </div>
+            
+            <div class="emergency-banner">
+                <h3>24/7 Emergency HVAC Service</h3>
+                <p>HVAC emergencies don't wait for business hours. When your heating or cooling system fails, call us anytime for immediate assistance.</p>
+                <div class="emergency-phone">(888) 918-9104</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Mullica Hill Ductless Experts</h4>
+                    <p>Your trusted local HVAC professionals serving Mullica Hill, NJ and surrounding areas. Specializing in ductless mini split installation, repair, and comprehensive HVAC services.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Our Services</h4>
+                    <p>Ductless Mini Split Installation<br>
+                    HVAC Repair & Maintenance<br>
+                    Emergency Service<br>
+                    Indoor Air Quality<br>
+                    Energy Efficiency Solutions</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Service Area</h4>
+                    <p>Mullica Hill, NJ 08062<br>
+                    Glassboro, Sewell, Pitman<br>
+                    Mantua, Washington Township<br>
+                    And surrounding Gloucester County areas</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Phone: <a href="tel:8889189104">(888) 918-9104</a><br>
+                    24/7 Emergency Service<br>
+                    Licensed & Insured<br>
+                    Free Estimates Available</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mullica Hill Ductless Experts. All rights reserved. Licensed HVAC contractor serving Mullica Hill, NJ and surrounding areas.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header background on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(26, 0, 51, 0.98)';
+            } else {
+                header.style.background = 'rgba(26, 0, 51, 0.95)';
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+
